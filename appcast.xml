@@ -3,6 +3,22 @@
     <channel>
         <title>Quick X Preview</title>
         <item>
+            <title>1.18</title>
+            <pubDate>Fri, 11 Dec 2026 11:48:39 +0530</pubDate>
+            <sparkle:criticalUpdate/>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/1dotaidev/quick-x-preview-release/releases/download/v1.18/Quick.X.Preview.1.18.dmg" length="10983858" type="application/octet-stream" sparkle:edSignature="xXF3yVB8oFNdr99rYS4zMTSl2tkFP/VtIg/T1+eV6jHOm491VXzmqhLqGk+XXvv32AbljKoTDMv85D+N38WQCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/1dotaidev/quick-x-preview-release/releases/download/v1.18/Quick%20X%20Preview19-18.delta" sparkle:deltaFrom="18" length="780678" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/XY2068ZbBjEbVkiN5wVUeFSPkN1Jjy7RCP87ElM/aQq/LvjWIlOcm8XrgmjrS8g1Q2KGghXHvj9+wbxaDurAA=="/>
+                <enclosure url="https://github.com/1dotaidev/quick-x-preview-release/releases/download/v1.18/Quick%20X%20Preview19-17.delta" sparkle:deltaFrom="17" length="895126" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0KKUU7rhgL/D2vgcaZ+398huGgXKsfmiEWx26/ndHqOII9AkfhZ1Z/+5ZBe0OgFJyXPquMKd7NrUUf4YB5xsAg=="/>
+                <enclosure url="https://github.com/1dotaidev/quick-x-preview-release/releases/download/v1.18/Quick%20X%20Preview19-16.delta" sparkle:deltaFrom="16" length="1024194" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="e9LD4b9TUpQCF2v/1GoIzGANbeUbjIJ3VIu/JpmJ+QeiS3WyZOyUMl894bFAdBM8AiANRfpgbPPHEmvuDj6tBg=="/>
+                <enclosure url="https://github.com/1dotaidev/quick-x-preview-release/releases/download/v1.18/Quick%20X%20Preview19-15.delta" sparkle:deltaFrom="15" length="1050210" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="crhHZZK9XM2t67vpgemZQ3dla7YrfF4jPyB//ZCDWzsTpJOVzoDy9cTtmYjB3nu9W9SSV5Adm6lCSdVXufJ0Cg=="/>
+                <enclosure url="https://github.com/1dotaidev/quick-x-preview-release/releases/download/v1.18/Quick%20X%20Preview19-14.delta" sparkle:deltaFrom="14" length="1213882" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YuNIu69vFn97OkT9FS9UQdhlYpfFLSM/6r8Z2KohpL9KDiTyZiMppZiIlbXqx1Viq+ikoBB0SjJSG6fsMijaAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.17</title>
             <pubDate>Sat, 05 Dec 2026 09:58:03 +0530</pubDate>
             <sparkle:criticalUpdate/>
@@ -32,21 +48,6 @@
                 <enclosure url="https://github.com/1dotaidev/quick-x-preview-release/releases/download/v1.16/Quick%20X%20Preview17-14.delta" sparkle:deltaFrom="14" length="718610" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="a1SIyPKdRFqCwVeDUHrdmI5CeT01mRnZczz0yOTFzGkLdMoQNtOkdN6eicGh4Dvygc1tpB+V0PhcPj187PFRCA=="/>
                 <enclosure url="https://github.com/1dotaidev/quick-x-preview-release/releases/download/v1.16/Quick%20X%20Preview17-13.delta" sparkle:deltaFrom="13" length="834270" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PM7s4CyYAsACgOwBlYenHTEuc4T7UjUPkwrymCA8EO/A+oSxs4u75Mbk5x5DPu9wvcbH2/pCISvkA8cchZgQBQ=="/>
                 <enclosure url="https://github.com/1dotaidev/quick-x-preview-release/releases/download/v1.16/Quick%20X%20Preview17-12.delta" sparkle:deltaFrom="12" length="1018222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TO1k2Ub+bpdO9JtKLKhrIgdivooKkwx2xdXp7FnSFVW9c3eY/eoNae5UlJxq7Gk8NBgVan+q6zUgQyMRozybDA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.15</title>
-            <pubDate>Sun, 29 Nov 2026 15:41:32 +0530</pubDate>
-            <sparkle:criticalUpdate/>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>1.15</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/1dotaidev/quick-x-preview-release/releases/download/v1.15/Quick.X.Preview.1.15.dmg" length="10390779" type="application/octet-stream" sparkle:edSignature="7tDk8LXQhiyts/xof/WUdvKLuFW0ACx0hXE8w0PjQ4LEp9QjPJh4Rdhvu6/89GJqU845pUOflDMy3Ok0chMsDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/1dotaidev/quick-x-preview-release/releases/download/v1.15/Quick%20X%20Preview16-15.delta" sparkle:deltaFrom="15" length="241126" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qH0PMLMVoUh9hRYgK3KvPBFy6CyLEHqWBOT6BX2AA1YDue1XDAwoV9Gw9QcCadYTn4LdX53xDTtJYK8xfeJ8Bg=="/>
-                <enclosure url="https://github.com/1dotaidev/quick-x-preview-release/releases/download/v1.15/Quick%20X%20Preview16-14.delta" sparkle:deltaFrom="14" length="523982" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="R8kO853NRwoxUohBUlWOFNu/2MmAnNkmLYtpJqEG2PVuXEOFXO6HOmKw8sYx5N5YTuWiI60OZ1ffk6Sl4BHGAg=="/>
-                <enclosure url="https://github.com/1dotaidev/quick-x-preview-release/releases/download/v1.15/Quick%20X%20Preview16-13.delta" sparkle:deltaFrom="13" length="669842" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DTEnt+hWo8Zy8jCx670blySgH+THKYeZ9N6sro7TsqxeAUwoRxfSVp8KKeBwAFPKIbeXekt3y+lPyWyl+9iVBg=="/>
-                <enclosure url="https://github.com/1dotaidev/quick-x-preview-release/releases/download/v1.15/Quick%20X%20Preview16-12.delta" sparkle:deltaFrom="12" length="855166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Yw6jw/2YZUuZGUkHmQLPu7OPKFLFPjv6M9ZJvblpgAqroEkAIk8ZRE8GFrEk9wbl9+1tmH0A1ZjoFETbjJWADQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
